@@ -1,0 +1,74 @@
+[
+    {
+        "name": "Bataan Defenders",
+        "logo": "bataan.png",
+        "wins": 10,
+        "losses": 1
+    },
+    {
+        "name": "Batangas Blades",
+        "logo": "batangas.png",
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Cabanatuan Rice Vanguards",
+        "logo": "cabanatuan.png",
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Cavite Generals",
+        "logo": "cavite.png",
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Cebu Sugbo Kings",
+        "logo": "cebu.png",
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Dasmari\u00f1as Monarchs",
+        "logo": "dasmarinas.png",
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Gensan Marlins",
+        "logo": "gensan.png",
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Laguna Titans",
+        "logo": "laguna.png",
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "MISBA North",
+        "logo": "misba.png",
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Montalban Slashers",
+        "logo": "montalban.png",
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Naga Bicol Express",
+        "logo": "naga.png",
+        "wins": 0,
+        "losses": 0
+    },
+    {
+        "name": "Taguig Threshers",
+        "logo": "taguig.png",
+        "wins": 0,
+        "losses": 0
+    }
+]
